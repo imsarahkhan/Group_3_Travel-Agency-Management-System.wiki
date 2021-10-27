@@ -7,8 +7,7 @@ This wiki is the main source of documentation for Travel Agency software.
 * [Team Members](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#team-members)
 * [Project Description](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Project-Description)
 * [Software Requirements](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Software-Requirements)
-* Software Design
-
+* [Software Design](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System.wiki.git)
 ## Team Members
 
 Organization: Carleton University
