@@ -5,4 +5,6 @@ The software design of this easy-to-use automated booking system is described as
 
 Our aim is to make the software flexible, that is, to add new features and modules to the system as per the client’s requirement. The data flow diagram describing the flow of the Travel Agency Management System is illustrated below. 
 
-# Data Flow Diagram:![Data Flow Diagram](Travel_agency_management.PNG)
+# Data Flow Diagram:
+
+![Picture1](https://user-images.githubusercontent.com/92967389/139007479-4691da94-b8e6-462e-9b18-16d3f88f2ddc.png)
