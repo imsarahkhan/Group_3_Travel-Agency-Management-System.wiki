@@ -84,6 +84,6 @@ The figure below shows a sample booking on the terminal. It makes use of all boo
 
 ## Documentation
 
-* [Developer Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/3.-Developer-Documentation)
+* [Developer Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation)
 
 * [User Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/2.-User-Documentation)
