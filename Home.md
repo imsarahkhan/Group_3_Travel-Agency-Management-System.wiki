@@ -68,7 +68,7 @@ The view/print trip feature displays the summary of the trip, and the client can
 
 The data flow diagram describing the flow of the Travel Agency Management System is illustrated below:
 
-![Data_Flow_Diagram](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/blob/Develop-1/Data_Flow_Diagram.png)
+![Data_Flow_Diagram](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/blob/Develop-1/Flow_Diagram.png)
 
 ## Testing Strategy
 
