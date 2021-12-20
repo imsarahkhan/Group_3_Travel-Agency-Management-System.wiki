@@ -5,7 +5,7 @@ This wiki is the main source of documentation for the users and developers of Tr
 ## Table of Contents
 
 * [Project Description](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#project-description)
-* [Documentation]
+* Documentation
   * [Developer Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation)
     * [Software Requirements](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation#software-requirements)
     * [Software Design](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation#software-design)
