@@ -91,5 +91,7 @@ The user will have the option to choose signup or login.
 
 * The users can log out of the system at any point in time as they wish. 
 
+![Logout](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/blob/Develop-1/images/logout.jpg)
+
 
 
