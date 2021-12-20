@@ -78,7 +78,7 @@ In unit testing, programmers test individual program units, such as functions in
 
 The figure below shows a sample booking on the terminal. It makes use of all booking types.
 
-![booking_sample_output](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/blob/Develop-1/booking_output.png) 
+![sample_1](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/blob/Develop-1/images/flight_hotel_car.jpg)
 
 ## Future Work
 As future work, we would like to extend our project by adding certain functionalities like modifying trips which allows the users to modify their booked trips. This feature will implement the removal of passengers which consecutively needs modification in the total fare. This feature will also allow the users to edit their booking type(flight, hotel, and car). Furthermore, we plan to work on the cancellation fees and refunds. As an enhancement, we would like to incorporate the database to maintain the information of our travel management system.
