@@ -5,13 +5,16 @@ This wiki is the main source of documentation for the users and developers of Tr
 ## Table of Contents
 
 * [Project Description](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#project-description)
-* [Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#documentation)
+* [Documentation]
   * [Developer Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation)
     * [Software Requirements](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation#software-requirements)
     * [Software Design](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation#software-design)
     * [Testing Strategy](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation#testing-strategy)
     * [Program Output](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation#program-output)
     * [Future Work](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation#future-work)
+  * [Doxygen Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Doxygen-Documentation)
+ * [User Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/User-Documentation)
+
 
 ## Project Description
 
@@ -26,14 +29,5 @@ In the present manual system, a client has to approach various travel agencies t
 * ### ***Software Purpose***
 
 The purpose of this project is to computerize the different operations in travel agencies through an easy-to-use automated booking system. We propose to develop an application program for travel agencies which provides a convenient way for clients to book services such as flights, hotel accommodation, and rental cars. The fundamental objective of the “Travel Agency Management System” is to develop a fast, practical, and reliable automated working platform to evolve a communication system between clients and the agency. This application is beneficial for both travel management agencies and clients in many ways. The design is to reduce the manual workload of travel services. One doesn’t need to visit the travel agency office to plan and book any trip through this software. It saves time for both the service providers and the clients. We intend to make the software flexible to add new features and modules to the system as per clients’ requirements.
-
-
-## Documentation
-
-* [Developer Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation)
-
-  * [Doxygen Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Doxygen-Documentation)
-
-* [User Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/User-Documentation)
 
 
