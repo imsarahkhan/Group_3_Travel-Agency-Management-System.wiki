@@ -5,11 +5,11 @@ This wiki is the main source of documentation for the users and developers of Tr
 ## Table of Contents
 
 * [Project Description](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#project-description)
-* [Software Requirements](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#software-requirements)
-* [Software Design](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#software-design)
-* [Testing Strategy](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#testing-strategy)
-* [Program Output](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#program-output)
-* [Future Work](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#future-work)
+* [Software Requirements](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation#software-requirements)
+* [Software Design](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation#software-design)
+* [Testing Strategy](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation#testing-strategy)
+* [Program Output](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation#program-output)
+* [Future Work](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation#future-work)
 * [Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#documentation)
 
 ## Project Description
@@ -32,3 +32,5 @@ The purpose of this project is to computerize the different operations in travel
 * [Developer Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Developer-Documentation)
 
 * [User Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/User-Documentation)
+
+* [Developer Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/Doxygen-Documentation)
