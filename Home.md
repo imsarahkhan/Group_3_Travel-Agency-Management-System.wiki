@@ -4,13 +4,13 @@ This wiki is the main source of documentation for the users and developers of Tr
 
 ## Table of Contents
 
-* [Project Description](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/1.-Home/_edit#project-description)
-* [Software Requirements](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/1.-Home/_edit#software-requirements)
-* [Software Design](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/1.-Home/_edit#software-design)
-* [Testing Strategy](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/1.-Home/_edit#testing-strategy)
-* [Program Output](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/1.-Home/_edit#program-output)
-* [Future Work](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/1.-Home/_edit#future-work)
-* [Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki/1.-Home/_edit#software-requirements)
+* [Project Description](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#project-description)
+* [Software Requirements](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#software-requirements)
+* [Software Design](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#software-design)
+* [Testing Strategy](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#testing-strategy)
+* [Program Output](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#program-output)
+* [Future Work](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#future-work)
+* [Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#software-requirements)
 
 ## Project Description
 
