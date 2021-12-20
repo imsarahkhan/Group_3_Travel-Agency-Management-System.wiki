@@ -10,7 +10,7 @@ This wiki is the main source of documentation for the users and developers of Tr
 * [Testing Strategy](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#testing-strategy)
 * [Program Output](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#program-output)
 * [Future Work](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#future-work)
-* [Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#software-requirements)
+* [Documentation](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/wiki#documentation)
 
 ## Project Description
 
