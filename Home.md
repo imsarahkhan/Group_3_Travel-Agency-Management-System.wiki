@@ -81,6 +81,7 @@ The figure below shows a sample booking on the terminal. It makes use of all boo
 ![booking_sample_output](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/blob/Develop-1/booking_sample.png) 
 
 ## Future Work
+As a future work, we would like to extend our project by adding  certain functionalities like modify trip which allows the users to modify their booked trip. This feature will implement removal of passengers which consecutively needs the modification in the total fare. This feature will also allow the users to edit their booking type(flight, hotel and car). Furthermore we plan to work on the cancellation fees and refunds. As an enhancement we would like to incorporate the database to maintain the information of our travel management system.
 
 ## Documentation
 
