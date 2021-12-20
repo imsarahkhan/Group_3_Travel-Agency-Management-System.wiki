@@ -73,7 +73,7 @@ The user will have the option to choose signup or login.
 * If the user wishes to add both hotel accommodation and a rental car to their trip, then the user will be prompted to select the desired hotel and rental car service and also the number of days.  
 * Since the user chooses all booking types, a 15% discount will be offered. The user can view the total fare of the trip as well as a summary of their booking for flight, hotel, and car.
 
-
+![flight_hotel_car](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/blob/Develop-1/images/flight_hotel_car.jpg)
 
 ### View_Print trip
 
