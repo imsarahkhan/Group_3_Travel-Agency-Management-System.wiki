@@ -1,6 +1,6 @@
 # Group 3 — Travel Agency Management system
 
-This wiki is the main source of documentation for the users and developers of Travel Agency software. 
+This wiki is the main source of documentation for the users and developers of Travel Software. 
 
 ## Table of Contents
 
