@@ -24,7 +24,9 @@ Go to https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/ an
 * Open the folder containing the project downloaded in the previous step and copy its path.
 * Open Cygwin64 Terminal, type cd `(path)`, and enter.
 * Ensure to initialize the project using make clean to remove all build artifacts.
-* Type the command make all and click on enter. The screenshot below shows the expected output after executing this command.
+* Run the `Project_Program.exe` from the cmake-build-debug folder. The screenshot below shows the expected output after executing this command.
+
+![Terminal](https://github.com/imsarahkhan/Group_3_Travel-Agency-Management-System/blob/u_develop/images/Terminal.jpg)
 
 ## Usage
 
